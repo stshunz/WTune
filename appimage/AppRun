@@ -1,0 +1,23 @@
+#!/bin/sh
+set -eu
+root="${APPDIR:-$(dirname "$(readlink -f "$0")")}"
+data="$root/usr/share/wtune"
+export WTUNE_HOME="${APPIMAGE:-$root/WTune.AppImage}.home"
+mkdir -p "$WTUNE_HOME/skins"
+if [ ! -e "$WTUNE_HOME/wtune.cfg" ]; then
+    cp "$data/wtune.cfg" "$WTUNE_HOME/"
+    chmod u+w "$WTUNE_HOME/wtune.cfg"
+fi
+for f in "$data"/skins/* "$data"/SKINS.md; do
+    dest="$WTUNE_HOME/${f#"$data"/}"
+    if [ ! -e "$dest" ]; then cp "$f" "$dest"; chmod u+w "$dest"; fi
+done
+if [ "${1:-}" = --demo ]; then
+    shift
+    mkdir -p "$WTUNE_HOME/demo"
+    for song in "$data"/demo/*; do
+        if [ ! -e "$WTUNE_HOME/demo/${song##*/}" ]; then cp "$song" "$WTUNE_HOME/demo/"; fi
+    done
+    set -- "$WTUNE_HOME/demo" "$@"
+fi
+exec "$root/usr/bin/wtune" --windowed --player "$@"
