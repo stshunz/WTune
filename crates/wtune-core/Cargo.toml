@@ -1,0 +1,7 @@
+[package]
+name = "wtune-core"
+version = "0.1.0"
+edition = "2021"
+description = "Chips de sonido y formatos de chiptune, sin dependencias"
+
+[dependencies]
