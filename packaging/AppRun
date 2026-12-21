@@ -1,0 +1,31 @@
+#!/bin/sh
+set -eu
+root="${APPDIR:-$(dirname "$(readlink -f "$0")")}"
+data="$root/usr/share/wtune"
+export WTUNE_HOME="${APPIMAGE:-$root/WTune.AppImage}.home"
+mkdir -p "$WTUNE_HOME/skins" "$WTUNE_HOME/roms"
+if [ ! -e "$WTUNE_HOME/Pruebas-Arcade" ]; then
+    cp -R "$data/Pruebas-Arcade" "$WTUNE_HOME/"
+    chmod u+rwX "$WTUNE_HOME/Pruebas-Arcade" "$WTUNE_HOME/Pruebas-Arcade/"*
+fi
+if [ "${1:-}" = --arcade ]; then
+    shift
+    set -- "$WTUNE_HOME/Pruebas-Arcade" "$@"
+fi
+if [ ! -e "$WTUNE_HOME/wtune.cfg" ]; then
+    cp "$data/wtune.cfg" "$WTUNE_HOME/"
+    chmod u+w "$WTUNE_HOME/wtune.cfg"
+fi
+for f in "$data"/skins/*; do
+    dest="$WTUNE_HOME/${f#"$data"/}"
+    if [ ! -e "$dest" ]; then cp "$f" "$dest"; chmod u+w "$dest"; fi
+done
+if [ "${1:-}" = --demo ]; then
+    shift
+    mkdir -p "$WTUNE_HOME/demo"
+    for song in "$data"/demo/*; do
+        if [ ! -e "$WTUNE_HOME/demo/${song##*/}" ]; then cp "$song" "$WTUNE_HOME/demo/"; fi
+    done
+    set -- "$WTUNE_HOME/demo" "$@"
+fi
+exec "$root/usr/bin/wtune" --windowed --player "$@"

@@ -1,0 +1,1 @@
+./configure --disable-all --disable-autodetect --disable-network --disable-x86asm --disable-debug --disable-doc --enable-avformat --enable-avcodec --enable-avutil --enable-swresample --enable-demuxer=mov,aac,mp3 --enable-decoder=aac,alac,mp3float --enable-parser=aac,mpegaudio --enable-protocol=file --enable-small --enable-pic

@@ -1,124 +1,62 @@
-# WTune · 0.2.0-beta.6
+# WTune
 
-**[Beta 6](docs/BETA6.md)** · SC68 para Atari ST y Amiga, ZSM para Commander X16 y conversiones en `output/`.
+Reproductor de chiptunes y música para Linux con interfaz en español e inglés, mando, ratón, skins y conversión a MP3, Ogg Vorbis y FLAC.
 
-**[Beta 5](docs/BETA5.md)** · SNSF y miniSNSF, SSEQ con bancos independientes, XGM multipista, XGM2 y MIDI. El motor SNSF incorpora componentes de uso personal no comercial.
+**WTune 1.0.2 · edición de código fuente para Linux.** Consulta el [alcance de la auditoría de la 1.0.0](docs/AUDITORIA.md) antes de redistribuir binarios.
 
-**Beta 4** · Clic derecho o B sobre una canción para convertir. L3 o F11 para alternar entre ventana y pantalla completa. El modo aleatorio se llama Random en la interfaz española.
+El reproductor registra 204 extensiones de audio y admite listas M3U y M3U8. Las pruebas de las 12 incorporaciones de la versión 1.0.0 se ejecutan sin motor privado. La compatibilidad varía según los chips, los efectos y los recursos que acompañan a la canción. Consulta [formatos y límites](docs/FORMATOS.md), [chips arcade](docs/CHIPS.md) y [componentes externos](docs/TERCEROS.md).
 
-[Novedades y pruebas de la beta 3](docs/BETA3.md) · [Guía de la beta arcade y PS2](docs/BETA.md)
+## Audio en la versión 1.0.2
 
-**Reproductor de chiptunes y música para Linux y Steam Deck**, escrito en Rust con SDL3. Abre un álbum de recreativa, mezcla sus pistas con tu música habitual y guarda la selección como lista M3U8.
+Se admiten M4A con AAC o ALAC y AAC en ADTS, además de MP3 con una cabecera ID3v2 vacía. La reproducción y la conversión a MP3, OGG o FLAC funcionan con el auxiliar wt-media incluido en la compilación. Se conserva el fichero original por defecto. Los archivos con DRM quedan fuera del soporte. La duración de un AAC sin contenedor MP4 puede ser aproximada.
 
-![Reproductor WTune Hi-Fi con su lista de pistas](docs/img/wtune.png)
+Para repetir la prueba con señales sintéticas ejecuta `python3 tools/tests/media.py dist/wtune`. Solo para generar esos ejemplos se necesita el programa ffmpeg con libmp3lame.
 
-[Formatos y compatibilidad](docs/FORMATOS.md) · [Controles y skins](SKINS.md) · [Próximos pasos](docs/ROADMAP.md) · [Colaborar](CONTRIBUTING.md)
+## Pruebas de las doce extensiones de la versión 1.0.0
 
-## Qué puedes hacer
+Ejecuta `python3 tools/tests/pack202.py Pruebas-202` y abre `Pruebas-202/Probar las 12.m3u8`. Empieza con el volumen bajo. Las pistas comprueban PSF2, SNSF, módulos de Furnace y FamiTracker y perfiles Namco. Conserva los ejecutables wt-* junto a wtune.
 
-- Arrastrar archivos, carpetas y listas locales al reproductor. Navegar por la biblioteca con mando, teclado o ratón.
-- Reproducir VGM/VGZ, NSF, SPC, PSF de PlayStation, QSF, módulos de tracker, MP3, OGG Vorbis y FLAC, entre otros.
-- Ver portadas incrustadas y de carpeta, activar Random y guardar listas que conservan las subpistas.
-- Elegir WTune Hi-Fi, Pulse o Classic HD y cargar skins externas compatibles de Winamp.
-- Exportar una pista o toda la lista a MP3, OGG Vorbis o FLAC. La línea de comandos también permite generar WAV.
+## Pruebas de recreativas
 
-## Primer arranque
+La AppImage arranca en ventana y crea una carpeta Pruebas-Arcade en su directorio .home. Arrástrala al reproductor o inicia la AppImage con --arcade. Para generar las mismas pistas desde las fuentes ejecuta `python3 tools/demo_arcade.py dist/Pruebas-Arcade`. Consulta [los detalles de los tres chips](docs/CHIPS.md).
 
-Si tienes una compilación **AppImage x86-64**, guárdala en una carpeta con permisos de escritura y ejecución. El AppImage arranca directamente en ventana y crea `WTune.AppImage.home/` a su lado.
+## Compilar y probar
 
-```bash
-chmod +x WTune.AppImage
-./WTune.AppImage
-```
+Necesitas Rust y Cargo (probados con 1.90), compiladores C y C++17, Bash y Linux. El reproductor enlaza con libsndfile.so.1, libsamplerate.so.0, libgme.so.0 y libopenmpt.so.0. Para la ventana usa libSDL3.so.0. Los ejemplos y pruebas necesitan Python 3 y un compilador C.
+ 
+Para compilar los auxiliares se necesitan CMake, Make, Python 3, zlib y las cabeceras de AdPlug, libbinio, OpenMPT, libxmp, libsidplayfp y libarchive. La lista para Ubuntu se encuentra en .github/workflows/ci.yml. La variable WTUNE_SDK permite indicar otro prefijo para las cabeceras y bibliotecas de wt-retro.
 
-Para escuchar las canciones de demostración, ejecuta `./WTune.AppImage --demo`. En Steam Deck puedes añadir el AppImage a Steam desde el modo escritorio como aplicación nativa de Linux, sin activar Proton. L3 (pulsar el stick izquierdo) o F11 alternan entre ventana y pantalla completa.
+~~~bash
+bash compilar.sh
+python3 tools/demo.py dist/demo
+./dist/wtune --windowed --player dist/demo
+~~~
 
-### Compilar desde este repositorio
+El script no instala paquetes. La primera compilación descarga unos 106 MiB de fuentes de terceros mediante curl y comprueba los 16 SHA-256 de [sources.lock](engines/sources.lock) y el de FFmpeg en [build.sh](engines/media/build.sh). Se necesitan además tar, gzip, xz, patch, sha256sum y pkg-config. Usa CMake 3.31 o una versión compatible. Para reutilizar las descargas, conserva target/sources o indica su ruta absoluta con WTUNE_SOURCES. Con la caché completa puedes ejecutar `WTUNE_OFFLINE=1 bash compilar.sh test`. WTUNE_JOBS controla los trabajos de Play! y Furnace y vale 4 por defecto.
 
-Necesitas Rust estable con Cargo, compiladores C y C++, CMake, Make, cabeceras de zlib y Linux, Bash, Python 3, libsndfile con soporte MPEG, Vorbis y FLAC, y libsamplerate. Para la interfaz necesitas SDL3. En CachyOS los paquetes de audio se llaman `libsndfile`, `libsamplerate` y `sdl3`. Usa ./compilar.sh para compilar también los motores auxiliares wt-arcade, wt-ps2, wt-retro y wt-pmd. Las dependencias Rust necesarias están en el árbol y Cargo usa el fichero de bloqueo sin descargar crates.
+ La orden `bash compilar.sh test` ejecuta las pruebas con SDL3 simulada. Puedes ejecutar `./dist/wtune --formats` sin entorno gráfico.
 
-Para compilar la beta 3 instala en el entorno de desarrollo las cabeceras de libsidplayfp 2.x con ReSID, AdPlug, libbinio, libopenmpt, libarchive y libxmp. La integración continua incluye los nombres de los paquetes para Ubuntu. Con un SDK externo usa WTUNE_SDK para indicar el prefijo que contiene include y lib. El ejecutable AppImage incluye las bibliotecas de ejecución.
+## Uso
 
-```bash
-./compilar.sh release
-./dist/wtune --windowed ./dist/demo
-```
+- Arranca en ventana. Usa `--menu` para el menú inicial o `--player` para el reproductor. Arrastra una carpeta sobre la ventana.
+- Pulsa F11 o L3 para cambiar de modo de pantalla. Usa el botón derecho o B sobre una canción para abrir las opciones de conversión. En **Carpeta de salida** entra con A o Intro y confirma la carpeta abierta con X, Espacio o el ratón. El destino queda en wtune.cfg. **Usar output/** restaura la ruta portable. Selecciona después MP3, OGG o FLAC.
+- Durante la conversión se muestra el porcentaje de audio procesado. En lote cada pista tiene igual peso. Si se desconoce la duración se muestra una barra en movimiento.
+- **Original · Conservar** es el valor inicial de cada conversión. Cámbialo a **Preguntar** antes de convertir una pista individual para decidir después de guardar y comprobar el audio. El borrado definitivo requiere elegirlo expresamente. B o Esc conservan el archivo. Las listas guardadas fuera de WTune no se modifican.
+- El borrado se limita a audio convencional y pistas independientes VGM, VGZ, PSG, MOD, XM, IT, S3M, SPC, GYM y S98. Quedan protegidos los lotes, las subpistas, los enlaces simbólicos, los archivos sin duración verificable y los que cambien antes de confirmar.
+- Mantén pulsada la derecha del teclado o cruceta, o el botón de pista siguiente con el ratón, para avanzar a 4×. Suelta para seguir a velocidad normal. Un toque corto cambia de pista.
+- Guarda tus skins en `dist/skins/` o en `$WTUNE_HOME/skins/` si has definido esa ruta. Las skins externas dependen de sus recursos y diseño. WTune no ejecuta sus scripts.
+- Un [motor externo](docs/PCM.md) puede ampliar los formatos. El programa solo lo inicia si defines explícitamente `WTUNE_DECODER` (preferente) o `WTUNE_FALLBACK` (solo tras un fallo de apertura) con una ruta absoluta. Instala únicamente motores de confianza.
 
-El directorio `dist/` se reconstruye al compilar. Mueve la carpeta completa a otra ubicación para conservar tu configuración, listas y exportaciones entre compilaciones. Mantén tu música fuera del directorio de compilación.
+~~~bash
+./dist/wtune --info dist/demo/Afterglow.vgm
+./dist/wtune --seconds 10 --flac muestra.flac dist/demo/Afterglow.vgm
+~~~
 
-| Arranque | Comando |
-|---|---|
-| Reproductor en ventana | `./dist/wtune --windowed --player` |
-| Biblioteca | `./dist/wtune --menu` |
-| Álbum o lista | `./dist/wtune "/ruta/a/mi álbum"` |
-| Extensiones y descripciones | `./dist/wtune --formats` |
+## Licencia
 
-### Crear un AppImage
+Las aportaciones originales de WTune se distribuyen bajo [GPL-3.0-only](LICENSE). Los programas y componentes de terceros mantienen sus términos individuales. Consulta los [avisos de terceros y los límites de distribución](NOTICE.md). Este repositorio se entrega sin AppImage ni motores privados.
 
-En Linux x86-64 necesitas Inkscape, mksquashfs (squashfs-tools) y el [runtime Type 2 para x86-64](https://github.com/AppImage/type2-runtime/releases). Para una compilación portable, prepara un directorio dedicado con SDL3, libsndfile.so.1, libsamplerate.so.0, las dependencias de audio y sus avisos. El script copia todo su contenido. Evita apuntarlo a una carpeta general del sistema.
 
-```bash
-WTUNE_LIB_DIR="$PWD/vendor-local/lib" ./compilar.sh release
-./appimage/build.sh dist ./vendor-local/runtime-x86_64
-./WTune.AppImage --demo
-```
+## Preparar el repositorio
 
-Sin WTUNE_LIB_DIR, el script busca SDL3 en el sistema y las demás bibliotecas se resuelven en el equipo de destino. Comprueba el resultado en el sistema de destino antes de distribuirlo.
-
-## Controles y temas
-
-| Acción | Mando | Teclado o ratón |
-|---|---|---|
-| Abrir o reproducir | A | Intro o clic |
-| Pausar | X | Espacio |
-| Pista anterior o siguiente | L1 / R1 | Re Pág / Av Pág |
-| Opciones de canción | B sobre la pista | Clic derecho sobre la pista |
-| Volver a la biblioteca | B → Ir a biblioteca | Botón Biblioteca o clic derecho fuera de la lista |
-| Ventana y pantalla completa | L3 | F11 |
-| Ver más pistas | Cruceta | Rueda o barra de desplazamiento |
-| Abrir menú | Start | M o Tab |
-
-Copia tus archivos de skin en `WTune.AppImage.home/skins/` o en `dist/skins/` si ejecutas el binario. Reinicia WTune y abre **Menú → Skin**. Las skins clásicas .wsz y .zip se leen sin descomprimir. El soporte .wal se limita a diseños compatibles con Winamp Modern 5.66. Las skins externas no se distribuyen en este repositorio.
-
-## Convertir música
-
-![Selección de formato y alcance de la conversión](docs/img/convertir.png)
-
-Haz clic derecho en una canción o selecciónala con la cruceta y pulsa **B**. Elige **Convertir a MP3**, **Convertir a OGG** o **Convertir a FLAC**. Confirma con clic o **A**. Puedes convertir la pista seleccionada mientras escuchas otra. Las opciones **Lista completa** incluyen todas las pistas reproducibles de la cola. Las exportaciones se guardan en `output/` junto a la configuración. La salida es estéreo a 44,1 kHz y 16 bits antes de la codificación. FLAC conserva esa señal. Para limitar la duración desde la terminal, usa un destino que aún no exista.
-
-```bash
-./dist/wtune --info ./dist/demo/Afterglow.vgm
-./dist/wtune --flac Afterglow.flac --seconds 60 ./dist/demo/Afterglow.vgm
-```
-
-## Compatibilidad de recreativas y PS2
-
-Se combinan 34 entradas del motor habitual con 14 entradas adicionales del motor auxiliar, incluidos los ES5505 y ES5506 experimentales. La fidelidad varía según la pista. Un tema puede perder canales si combina varios chips o usa órdenes pendientes. Para comprobar un álbum y generar un informe local ejecuta
-
-```bash
-python3 tools/auditar_vgm.py "/ruta/a/arcades" --csv informe.csv
-```
-
-WTune ya reproduce algunas variantes MIB, VAG y ADX de PS2. La beta añade **PSF2 y miniPSF2** mediante emulación IOP y SPU2, audio ADS/SS2 y capturas DRO. Consulta el [inventario de formatos, chips y limitaciones](docs/FORMATOS.md).
-
-## Pruebas
-
-Después de compilar en modo release, ejecuta desde la raíz
-
-```bash
-cargo test --release --locked --offline --workspace
-python3 -m unittest tools.tests.test_audit
-python3 tools/tests/arcade.py
-python3 tools/tests/extended.py
-python3 tools/tests/chips.py
-./tools/tests/audio.sh
-./tools/tests/raton.sh
-```
-
-Las pruebas generan sus pistas. La navegación usa una SDL simulada. Las pruebas opcionales con datos externos se describen en [archivos de referencia](tools/tests/externos/README.md). El flujo de GitHub Actions ejecuta estas comprobaciones en Linux.
-
-## Código y distribución
-
-El motor está en [wtune-core](crates/wtune-core/src), la interfaz de SDL en [wtune-sdl3](crates/wtune-sdl3/src) y la aplicación en [wtune](crates/wtune/src).
-
-Consulta [procedencia y licencias](NOTICE.md), [créditos de terceros](docs/THIRD-PARTY.md) y [preparación de GitHub](docs/PUBLICACION.md). La licencia global del proyecto está pendiente de revisión.
+Utiliza únicamente el árbol de fuentes, incluidos .github, .gitattributes y .gitignore. Ejecuta `python3 tools/comprobar_fuentes.py` en la copia Git para detectar archivos binarios y rutas prohibidas en el índice. La comprobación no valida la compatibilidad jurídica. No incluyas dist, target, la AppImage de ensayo ni tu biblioteca musical.

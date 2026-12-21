@@ -1,0 +1,9 @@
+[package]
+name = "wtune-sdl3"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-only"
+description = "SDL3 cargado con dlopen: lo justo para un reproductor"
+
+[dependencies]
+wtune-core = { path = "../wtune-core" }

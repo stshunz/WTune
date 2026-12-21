@@ -1,0 +1,8 @@
+[package]
+name = "wtune-core"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-only"
+description = "Chips de sonido y formatos de chiptune para WTune"
+
+[dependencies]

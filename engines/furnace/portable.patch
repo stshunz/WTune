@@ -1,0 +1,86 @@
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -290,7 +290,7 @@
+ set(OPUS_X86_MAY_HAVE_AVX2 OFF CACHE BOOL "Enable AVX2 for Opus" FORCE)
+ set(OPUS_FORTIFY_SOURCE OFF CACHE BOOL "Enable Fortify Source" FORCE)
+ set(OPUS_STACK_PROTECTOR OFF CACHE BOOL "Enable Fortify Source" FORCE)
+-add_subdirectory(extern/opus EXCLUDE_FROM_ALL)
++# Opus disabled in WTune
+ set(KLATTSCH_BUILD_TEXT_COMPILER OFF CACHE BOOL "Build the Klattsch text-to-phoneme compiler" FORCE)
+ add_subdirectory(extern/klattsch-cpp EXCLUDE_FROM_ALL)
+ list(APPEND DEPENDENCIES_LIBRARIES klattsch::klattsch)
+@@ -299,14 +299,9 @@
+   list(APPEND DEPENDENCIES_DEFINES HAVE_SNDFILE)
+   if (SYSTEM_LIBSNDFILE)
+     find_package(PkgConfig REQUIRED)
+-    pkg_check_modules(LIBSNDFILE REQUIRED sndfile)
+-    list(APPEND DEPENDENCIES_INCLUDE_DIRS ${LIBSNDFILE_INCLUDE_DIRS})
+-    list(APPEND DEPENDENCIES_COMPILE_OPTIONS ${LIBSNDFILE_CFLAGS_OTHER})
+-    list(APPEND DEPENDENCIES_LIBRARIES ${LIBSNDFILE_LIBRARIES})
+-    list(APPEND DEPENDENCIES_LIBRARY_DIRS ${LIBSNDFILE_LIBRARY_DIRS})
+-    list(APPEND DEPENDENCIES_LINK_OPTIONS ${LIBSNDFILE_LDFLAGS_OTHER})
+-    list(APPEND DEPENDENCIES_LEGACY_LDFLAGS ${LIBSNDFILE_LDFLAGS})
+-    message(STATUS "Using system-installed libsndfile")
++    find_library(WT_SF NAMES sndfile libsndfile.so.1 REQUIRED)
++    list(APPEND DEPENDENCIES_LIBRARIES ${WT_SF})
++    list(APPEND DEPENDENCIES_INCLUDE_DIRS extern/libsndfile-modified/include)
+   else()
+     # Ogg, Vorbis, FLAC and MP3
+     if (WITH_OGG)
+@@ -1213,7 +1208,6 @@
+   elseif(USE_GLES)
+     list(APPEND DEPENDENCIES_LIBRARIES GLESv2)
+   else()
+-    list(APPEND DEPENDENCIES_LIBRARIES GL)
+   endif()
+   if (USE_GLES)
+     message(STATUS "UI render backend: OpenGL ES 2.0")
+@@ -1230,7 +1224,6 @@
+     if (WIN32)
+       list(APPEND DEPENDENCIES_LIBRARIES opengl32)
+     else()
+-      list(APPEND DEPENDENCIES_LIBRARIES GL)
+     endif()
+   endif()
+   message(STATUS "UI render backend: OpenGL 1.1")
+--- a/src/engine/engine.cpp
++++ b/src/engine/engine.cpp
+@@ -4299,12 +4299,7 @@
+ }
+ 
+ bool DivEngine::prePreInit() {
+-  // init config
+-  initConfDir();
+-  logD("config path: %s",configPath.c_str());
+-
+-  configLoaded=true;
+-  return loadConf();
++  configLoaded=true; return true;
+ }
+ 
+ bool DivEngine::preInit(bool noSafeMode) {
+--- a/src/engine/filePlayer.h
++++ b/src/engine/filePlayer.h
+@@ -1,3 +1,4 @@
++#include <climits>
+ /**
+  * Furnace Tracker - multi-system chiptune tracker
+  * Copyright (C) 2021-2026 tildearrow and contributors
+--- a/src/engine/sample.cpp
++++ b/src/engine/sample.cpp
+@@ -1408,7 +1408,7 @@
+   // TODO: pad to 256.
+   if (NOT_IN_FORMAT(DIV_SAMPLE_DEPTH_ADPCM_A)) { // ADPCM-A
+     if (!initInternal(DIV_SAMPLE_DEPTH_ADPCM_A,samples)) return;
+-    yma_encode(data16,dataA,(samples+511)&(~0x1ff));
++    yma_encode(data16,dataA,(samples+511)&(~0x1ff),0);
+   }
+   if (NOT_IN_FORMAT(DIV_SAMPLE_DEPTH_ADPCM_B)) { // ADPCM-B
+     if (!initInternal(DIV_SAMPLE_DEPTH_ADPCM_B,samples)) return;
+--- a/src/fileutils/cfile.cpp
++++ b/src/fileutils/cfile.cpp
+@@ -1,3 +1,4 @@
++#include <cstring>
+ /**
+  * Furnace Tracker - multi-system chiptune tracker
+  * Copyright (C) 2021-2026 tildearrow and contributors

@@ -1,0 +1,16 @@
+name: Linux
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          python3 tools/comprobar_fuentes.py
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends curl ca-certificates patch pkg-config libbz2-dev libcurl4-openssl-dev cmake make g++ zlib1g-dev libadplug-dev libbinio-dev libopenmpt-dev libxmp-dev libsidplayfp-dev libarchive-dev libgme0 libopenmpt0t64 libsamplerate0 libsndfile1
+          bash compilar.sh test

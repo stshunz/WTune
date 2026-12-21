@@ -1,0 +1,914 @@
+{
+  "libFLAC.so.12": {
+    "deb": "https://deb.debian.org/debian/pool/main/f/flac/libflac12_1.4.2+ds-2_amd64.deb",
+    "deb_sha256": "4d8431c274eef13ec9ee2c0bf988c34b4342367dec053b7f69a432525be5b1fe",
+    "match": "SHA256",
+    "notice": "LICENSES/debian/libflac12.txt",
+    "original_sha256": "356a0a7f8f9d593ea6302c65c2dbcbab4367129ff22c7fe1ecea651fcbabd352",
+    "package": "libflac12",
+    "sha256": "356a0a7f8f9d593ea6302c65c2dbcbab4367129ff22c7fe1ecea651fcbabd352",
+    "source": "flac",
+    "source_version": "1.4.2+ds-2",
+    "sources": [
+      {
+        "sha256": "2f855e77c68e3e9818b47553bb4f33918fb558fe9cf58b30a089a99f811d3beb",
+        "url": "https://deb.debian.org/debian/pool/main/f/flac/flac_1.4.2+ds-2.dsc"
+      },
+      {
+        "sha256": "47274ac8fcb1f0e6caa91d29f943925d7a40c0a3f6357c3275773bdb1ee46638",
+        "url": "https://deb.debian.org/debian/pool/main/f/flac/flac_1.4.2+ds.orig.tar.xz"
+      },
+      {
+        "sha256": "8e3132e8e4a6e459c5a360c8a7e85c2aa6e2a0612687ef124ff65bcae82e90d8",
+        "url": "https://deb.debian.org/debian/pool/main/f/flac/flac_1.4.2+ds-2.debian.tar.xz"
+      }
+    ],
+    "version": "1.4.2+ds-2"
+  },
+  "libSDL3.so.0": {
+    "deb": "https://deb.debian.org/debian/pool/main/libs/libsdl3/libsdl3-0_3.2.10+ds-1_amd64.deb",
+    "deb_sha256": "61a129998d64240b912b1cf0339e7033af1aa9fd4095a2430f2f7ce2fd3ab3e4",
+    "match": "ELF Build ID, RUNPATH=$ORIGIN",
+    "notice": "LICENSES/debian/libsdl3-0.txt",
+    "original_sha256": "658e6844c46053bd176c92da8be21e5f36d07bc3be72a279e1c47ac6811b51c4",
+    "package": "libsdl3-0",
+    "sha256": "d6c438a135b42c688b4baf1b7ec5e0339ab5fcf58cd37d8de96c329b2acd2592",
+    "source": "libsdl3",
+    "source_version": "3.2.10+ds-1",
+    "sources": [
+      {
+        "sha256": "bba5b49a77ce119e6a5342a6fd220d5bd59b42403f3407507d5d1706e5f8416a",
+        "url": "https://deb.debian.org/debian/pool/main/libs/libsdl3/libsdl3_3.2.10+ds-1.dsc"
+      },
+      {
+        "sha256": "dede2b1f08d2a7c6c5ec558258de75c846c5e3ea5e5687f8b2f9d896c8467335",
+        "url": "https://deb.debian.org/debian/pool/main/libs/libsdl3/libsdl3_3.2.10+ds.orig.tar.xz"
+      },
+      {
+        "sha256": "455d6dd4e8bfbe44edb963064534d5bfbe005f1574b260c770f3af49df31b80a",
+        "url": "https://deb.debian.org/debian/pool/main/libs/libsdl3/libsdl3_3.2.10+ds-1.debian.tar.xz"
+      }
+    ],
+    "version": "3.2.10+ds-1"
+  },
+  "libacl.so.1": {
+    "deb": "https://deb.debian.org/debian/pool/main/a/acl/libacl1_2.3.2-2+b1_amd64.deb",
+    "deb_sha256": "08074f01e384bc07c0c2d79a58cf4a6523f71cf75d1808101c79617656c9a39d",
+    "match": "SHA256",
+    "notice": "LICENSES/debian/libacl1.txt",
+    "original_sha256": "3c03774961231d8485a4dba36ec359a95939a84719799c58cd26173e44bbde90",
+    "package": "libacl1",
+    "sha256": "3c03774961231d8485a4dba36ec359a95939a84719799c58cd26173e44bbde90",
+    "source": "acl",
+    "source_version": "2.3.2-2",
+    "sources": [
+      {
+        "sha256": "1f42130ccb5442fe2db2aee1dcc03c51a31512dd2519a38e8fc9270c5abbc807",
+        "url": "https://deb.debian.org/debian/pool/main/a/acl/acl_2.3.2-2.dsc"
+      },
+      {
+        "sha256": "97203a72cae99ab89a067fe2210c1cbf052bc492b479eca7d226d9830883b0bd",
+        "url": "https://deb.debian.org/debian/pool/main/a/acl/acl_2.3.2.orig.tar.xz"
+      },
+      {
+        "sha256": "184c6a903490885a096095db67b433a04542c6569f167cbe8115268c0f227273",
+        "url": "https://deb.debian.org/debian/pool/main/a/acl/acl_2.3.2.orig.tar.xz.asc"
+      },
+      {
+        "sha256": "e27b6e194c0a7554595d76f96acdceb800631bdc46c36457b73bc7e4a0c5f2ee",
+        "url": "https://deb.debian.org/debian/pool/main/a/acl/acl_2.3.2-2.debian.tar.xz"
+      }
+    ],
+    "version": "2.3.2-2+b1"
+  },
+  "libadplug-2.3.3.so.0": {
+    "deb": "https://deb.debian.org/debian/pool/main/a/adplug/libadplug-2.3.3-0_2.3.3+dfsg-2_amd64.deb",
+    "deb_sha256": "0643ec2e72875d98a5090948dbe5311d7fb9611d9340a97b86f46918080275c0",
+    "match": "SHA256",
+    "notice": "LICENSES/debian/libadplug-2.3.3-0.txt",
+    "original_sha256": "c73d17098c6e76882015c5864b60da9eba6664fd543e783320dbe59b72e2e5fe",
+    "package": "libadplug-2.3.3-0",
+    "sha256": "c73d17098c6e76882015c5864b60da9eba6664fd543e783320dbe59b72e2e5fe",
+    "source": "adplug",
+    "source_version": "2.3.3+dfsg-2",
+    "sources": [
+      {
+        "sha256": "900c50fba37097c1307d6d537bf4f86a819ec6355a67ba2ab23f9a7bf56fa4a1",
+        "url": "https://deb.debian.org/debian/pool/main/a/adplug/adplug_2.3.3+dfsg-2.dsc"
+      },
+      {
+        "sha256": "ab3fdf20a1a7ae31da9064d70b5f5f5ce8f2d0252f5e8f5c0773f08b93863486",
+        "url": "https://deb.debian.org/debian/pool/main/a/adplug/adplug_2.3.3+dfsg.orig.tar.xz"
+      },
+      {
+        "sha256": "7349ef9c534c763e5a27ae350330e482d03684a22b08d305b321ebbe3c106f8e",
+        "url": "https://deb.debian.org/debian/pool/main/a/adplug/adplug_2.3.3+dfsg-2.debian.tar.xz"
+      }
+    ],
+    "version": "2.3.3+dfsg-2"
+  },
+  "libarchive.so.13": {
+    "deb": "https://deb.debian.org/debian/pool/main/liba/libarchive/libarchive13t64_3.7.4-4+deb13u1_amd64.deb",
+    "deb_sha256": "12e06195a899e8db371803ed70111fc7302573d3ed84e967d3d48ef2d543ace8",
+    "match": "SHA256",
+    "notice": "LICENSES/debian/libarchive13t64.txt",
+    "original_sha256": "9b8d5d966c7544aeaef792c4a3568ee9ae58f807b9d71922754d024a59ff37b9",
+    "package": "libarchive13t64",
+    "sha256": "9b8d5d966c7544aeaef792c4a3568ee9ae58f807b9d71922754d024a59ff37b9",
+    "source": "libarchive",
+    "source_version": "3.7.4-4+deb13u1",
+    "sources": [
+      {
+        "sha256": "0579aa62c9b547a520fd3af48382b1b071c75dde75643c5063fc5f5dcb80545b",
+        "url": "https://deb.debian.org/debian/pool/main/liba/libarchive/libarchive_3.7.4-4+deb13u1.dsc"
+      },
+      {
+        "sha256": "f887755c434a736a609cbd28d87ddbfbe9d6a3bb5b703c22c02f6af80a802735",
+        "url": "https://deb.debian.org/debian/pool/main/liba/libarchive/libarchive_3.7.4.orig.tar.xz"
+      },
+      {
+        "sha256": "400b72233b64fae8d93a180f7330d0015a48fe93cdfb56329190b4d1a099d816",
+        "url": "https://deb.debian.org/debian/pool/main/liba/libarchive/libarchive_3.7.4.orig.tar.xz.asc"
+      },
+      {
+        "sha256": "72da9703b642c6c9bc0432704f1ad14919c57f743336396b5f8aefaf9bf79874",
+        "url": "https://deb.debian.org/debian/pool/main/liba/libarchive/libarchive_3.7.4-4+deb13u1.debian.tar.xz"
+      }
+    ],
+    "version": "3.7.4-4+deb13u1"
+  },
+  "libbinio.so.1": {
+    "deb": "https://deb.debian.org/debian/pool/main/libb/libbinio/libbinio1v5_1.5+dfsg-0.1+b2_amd64.deb",
+    "deb_sha256": "2f1525046a4dc9097f6edbe02fa05c35e7f4e6941fcc9f53c4d41ea9b622291e",
+    "match": "SHA256",
+    "notice": "LICENSES/debian/libbinio1v5.txt",
+    "original_sha256": "e1f44e4f506b5dedd22efc9ea264bf9c711cfb79f4801f7a90bd6ae60db96782",
+    "package": "libbinio1v5",
+    "sha256": "e1f44e4f506b5dedd22efc9ea264bf9c711cfb79f4801f7a90bd6ae60db96782",
+    "source": "libbinio",
+    "source_version": "1.5+dfsg-0.1",
+    "sources": [
+      {
+        "sha256": "e737e347d697425d9dc806abeac7c583b421a7529029fe9fedfde2415dc5e9e4",
+        "url": "https://deb.debian.org/debian/pool/main/libb/libbinio/libbinio_1.5+dfsg-0.1.dsc"
+      },
+      {
+        "sha256": "fe204822d7ac1b409b07c4ae4e3d657bc3d53352df73211215a97cdf39da0b9b",
+        "url": "https://deb.debian.org/debian/pool/main/libb/libbinio/libbinio_1.5+dfsg.orig.tar.gz"
+      },
+      {
+        "sha256": "64b77c869b90caf40377accd279821b9b540427cfdbaa99a01fce0e20bcd2498",
+        "url": "https://deb.debian.org/debian/pool/main/libb/libbinio/libbinio_1.5+dfsg-0.1.debian.tar.xz"
+      }
+    ],
+    "version": "1.5+dfsg-0.1+b2"
+  },
+  "libbsd.so.0": {
+    "deb": "https://deb.debian.org/debian/pool/main/libb/libbsd/libbsd0_0.12.2-2_amd64.deb",
+    "deb_sha256": "e5a85986fa6bec3307ab1bc860736b478b331882bc45e17675a7bdf88eecb43a",
+    "match": "SHA256",
+    "notice": "LICENSES/debian/libbsd0.txt",
+    "original_sha256": "167e3fa2b6320ce61534a48002e6d0921f61d61eae88a669c117e23ed3de9f37",
+    "package": "libbsd0",
+    "sha256": "167e3fa2b6320ce61534a48002e6d0921f61d61eae88a669c117e23ed3de9f37",
+    "source": "libbsd",
+    "source_version": "0.12.2-2",
+    "sources": [
+      {
+        "sha256": "01eb1d0c896096f9038213f5f00376ecfd1c0d1def21b7042f28ae070e4837e3",
+        "url": "https://deb.debian.org/debian/pool/main/libb/libbsd/libbsd_0.12.2-2.dsc"
+      },
+      {
+        "sha256": "b88cc9163d0c652aaf39a99991d974ddba1c3a9711db8f1b5838af2a14731014",
+        "url": "https://deb.debian.org/debian/pool/main/libb/libbsd/libbsd_0.12.2.orig.tar.xz"
+      },
+      {
+        "sha256": "620dc92f158ebe0a650c0e92214a8121b927276895dc9a1dcaa38f627fa0fcb0",
+        "url": "https://deb.debian.org/debian/pool/main/libb/libbsd/libbsd_0.12.2.orig.tar.xz.asc"
+      },
+      {
+        "sha256": "36c878a32c1f190ca2cb474de5c6139990a6c029906493d3566770b1ebd569bf",
+        "url": "https://deb.debian.org/debian/pool/main/libb/libbsd/libbsd_0.12.2-2.debian.tar.xz"
+      }
+    ],
+    "version": "0.12.2-2"
+  },
+  "libbz2.so.1.0": {
+    "deb": "https://deb.debian.org/debian/pool/main/b/bzip2/libbz2-1.0_1.0.8-6_amd64.deb",
+    "deb_sha256": "cba4cda04244b5e481bb15524bc3c983a7d1b6f330013b9b381706a2fcb65310",
+    "match": "SHA256",
+    "notice": "LICENSES/debian/libbz2-1.0.txt",
+    "original_sha256": "c630f057efedc12f848710d71f40283895591e5b4608539f387895c64e0553da",
+    "package": "libbz2-1.0",
+    "sha256": "c630f057efedc12f848710d71f40283895591e5b4608539f387895c64e0553da",
+    "source": "bzip2",
+    "source_version": "1.0.8-6",
+    "sources": [
+      {
+        "sha256": "cd3bfd77254a6b5ef1be144bdc90a0dd374bc8206afd98ba4abf828741b79820",
+        "url": "https://deb.debian.org/debian/pool/main/b/bzip2/bzip2_1.0.8-6.dsc"
+      },
+      {
+        "sha256": "ab5a03176ee106d3f0fa90e381da478ddae405918153cca248e682cd0c4a2269",
+        "url": "https://deb.debian.org/debian/pool/main/b/bzip2/bzip2_1.0.8.orig.tar.gz"
+      },
+      {
+        "sha256": "648ed0dac9a041ba6951e0cca521628aa39947cefee78139f7b934a5dc502095",
+        "url": "https://deb.debian.org/debian/pool/main/b/bzip2/bzip2_1.0.8-6.debian.tar.bz2"
+      }
+    ],
+    "version": "1.0.8-6"
+  },
+  "libgcc_s.so.1": {
+    "deb": "https://deb.debian.org/debian/pool/main/g/gcc-14/libgcc-s1_14.2.0-19_amd64.deb",
+    "deb_sha256": "3c71917b490d1a17aed43196a2787a256ecf060526cdb20216a74bedc061b150",
+    "match": "SHA256",
+    "notice": "LICENSES/debian/libgcc-s1.txt",
+    "original_sha256": "30c61ab012a4241bed033725a09b61f5fdd3bb7df95ee852d0b096520524c7af",
+    "package": "libgcc-s1",
+    "sha256": "30c61ab012a4241bed033725a09b61f5fdd3bb7df95ee852d0b096520524c7af",
+    "source": "gcc-14",
+    "source_version": "14.2.0-19",
+    "sources": [
+      {
+        "sha256": "7db1e202cce66617e9134a662c877a3a773de5b612fd52179815877e0ecfb847",
+        "url": "https://deb.debian.org/debian-security/pool/updates/main/g/gcc-14/gcc-14_14.2.0-19.dsc"
+      },
+      {
+        "sha256": "e162a5ef3f0077ecae598c6556908d2ab80841532df3398072a96a6df6e6aa29",
+        "url": "https://deb.debian.org/debian-security/pool/updates/main/g/gcc-14/gcc-14_14.2.0.orig.tar.gz"
+      },
+      {
+        "sha256": "31cbab4bafa48aa1c540497bd8098cbcf98e673778f927651ed944709f687781",
+        "url": "https://deb.debian.org/debian-security/pool/updates/main/g/gcc-14/gcc-14_14.2.0-19.debian.tar.xz"
+      }
+    ],
+    "version": "14.2.0-19"
+  },
+  "libgcrypt.so.20": {
+    "deb": "https://deb.debian.org/debian/pool/main/libg/libgcrypt20/libgcrypt20_1.11.0-7+deb13u1_amd64.deb",
+    "deb_sha256": "f0eb41f8cb40896e0822e9ab65611e8383c12b721c76c54764f744abb4a8c247",
+    "match": "SHA256",
+    "notice": "LICENSES/debian/libgcrypt20.txt",
+    "original_sha256": "c3d1cec07ff0d9f4c3abb67d5d828d4cfcda57c87837f0398efdafe3e01bd92c",
+    "package": "libgcrypt20",
+    "sha256": "c3d1cec07ff0d9f4c3abb67d5d828d4cfcda57c87837f0398efdafe3e01bd92c",
+    "source": "libgcrypt20",
+    "source_version": "1.11.0-7+deb13u1",
+    "sources": [
+      {
+        "sha256": "727fae4a95bafe8b2094f75d880d3c63f8066865cb552422492cafd675887c80",
+        "url": "https://deb.debian.org/debian-security/pool/updates/main/libg/libgcrypt20/libgcrypt20_1.11.0-7+deb13u1.dsc"
+      },
+      {
+        "sha256": "09120c9867ce7f2081d6aaa1775386b98c2f2f246135761aae47d81f58685b9c",
+        "url": "https://deb.debian.org/debian-security/pool/updates/main/libg/libgcrypt20/libgcrypt20_1.11.0.orig.tar.bz2"
+      },
+      {
+        "sha256": "9fedf4f7bb80d5178d4e26ec2f03ba5fc44eddfc72c2e9966d7d619aeee3df2c",
+        "url": "https://deb.debian.org/debian-security/pool/updates/main/libg/libgcrypt20/libgcrypt20_1.11.0.orig.tar.bz2.asc"
+      },
+      {
+        "sha256": "08deb210f65066655791c8d2f1b1a40907abce6e0e0e07e6d2942426c5b4f3b8",
+        "url": "https://deb.debian.org/debian-security/pool/updates/main/libg/libgcrypt20/libgcrypt20_1.11.0-7+deb13u1.debian.tar.xz"
+      }
+    ],
+    "version": "1.11.0-7+deb13u1"
+  },
+  "libgme.so.0": {
+    "deb": "https://deb.debian.org/debian/pool/main/g/game-music-emu/libgme0_0.6.3-7+b2_amd64.deb",
+    "deb_sha256": "fbcef23f20099dd7b88a3d9edb79482359b2ab845632acb929313df7d2c5b6b7",
+    "match": "SHA256",
+    "notice": "LICENSES/debian/libgme0.txt",
+    "original_sha256": "b5d824b8774a8d934e796464ebd45f161f2d7c455ad16e25b0cacf84c638ae70",
+    "package": "libgme0",
+    "sha256": "b5d824b8774a8d934e796464ebd45f161f2d7c455ad16e25b0cacf84c638ae70",
+    "source": "game-music-emu",
+    "source_version": "0.6.3-7",
+    "sources": [
+      {
+        "sha256": "97f3a9db6ede894fda60f7f40b26af649c7f7e0b461d9ff385bd8cfcf4c7f01a",
+        "url": "https://deb.debian.org/debian/pool/main/g/game-music-emu/game-music-emu_0.6.3-7.dsc"
+      },
+      {
+        "sha256": "4c5a7614acaea44e5cb1423817d2889deb82674ddbc4e3e1291614304b86fca0",
+        "url": "https://deb.debian.org/debian/pool/main/g/game-music-emu/game-music-emu_0.6.3.orig.tar.gz"
+      },
+      {
+        "sha256": "1b28959aaf60e0546bc37625e0a26388faf133f92c88466a6452931268506ef6",
+        "url": "https://deb.debian.org/debian/pool/main/g/game-music-emu/game-music-emu_0.6.3-7.debian.tar.xz"
+      }
+    ],
+    "version": "0.6.3-7+b2"
+  },
+  "libgpg-error.so.0": {
+    "deb": "https://deb.debian.org/debian/pool/main/libg/libgpg-error/libgpg-error0_1.51-4_amd64.deb",
+    "deb_sha256": "22b95570fd41c113ef6f5651563b4d748292844baab1278a46eb940c1dec2322",
+    "match": "SHA256",
+    "notice": "LICENSES/debian/libgpg-error0.txt",
+    "original_sha256": "0f791efb82fb4a48f2704bd2bebc509e97d91aeec6102f7148a9dadca1cb7594",
+    "package": "libgpg-error0",
+    "sha256": "0f791efb82fb4a48f2704bd2bebc509e97d91aeec6102f7148a9dadca1cb7594",
+    "source": "libgpg-error",
+    "source_version": "1.51-4",
+    "sources": [
+      {
+        "sha256": "fecb803e22016cbf46b7c0a0d5c23f8a45a2f70fa10d3b3b67b10be917987410",
+        "url": "https://deb.debian.org/debian/pool/main/libg/libgpg-error/libgpg-error_1.51-4.dsc"
+      },
+      {
+        "sha256": "be0f1b2db6b93eed55369cdf79f19f72750c8c7c39fc20b577e724545427e6b2",
+        "url": "https://deb.debian.org/debian/pool/main/libg/libgpg-error/libgpg-error_1.51.orig.tar.bz2"
+      },
+      {
+        "sha256": "5e8c9179635b3105f4c07d09168fda9ce039607e926628aec6a06134908be918",
+        "url": "https://deb.debian.org/debian/pool/main/libg/libgpg-error/libgpg-error_1.51.orig.tar.bz2.asc"
+      },
+      {
+        "sha256": "9d1edd110f540c9f7163035f352836dd968ca38977f31adb073b99b9a05f8c4d",
+        "url": "https://deb.debian.org/debian/pool/main/libg/libgpg-error/libgpg-error_1.51-4.debian.tar.xz"
+      }
+    ],
+    "version": "1.51-4"
+  },
+  "liblz4.so.1": {
+    "deb": "https://deb.debian.org/debian/pool/main/l/lz4/liblz4-1_1.10.0-4_amd64.deb",
+    "deb_sha256": "c31ec4c7c82755a38b2f3fe066fc0c5518cc91a601a268fbcd19bdacb1f22e1e",
+    "match": "SHA256",
+    "notice": "LICENSES/debian/liblz4-1.txt",
+    "original_sha256": "67bf8b84af77e962e09be661944f7c61393c4806746734e36db9fbdaebc1de36",
+    "package": "liblz4-1",
+    "sha256": "67bf8b84af77e962e09be661944f7c61393c4806746734e36db9fbdaebc1de36",
+    "source": "lz4",
+    "source_version": "1.10.0-4",
+    "sources": [
+      {
+        "sha256": "394c635aa75a21cd5896680e48821c05336645072ae866b2717d53f36b9ba851",
+        "url": "https://deb.debian.org/debian/pool/main/l/lz4/lz4_1.10.0-4.dsc"
+      },
+      {
+        "sha256": "537512904744b35e232912055ccf8ec66d768639ff3abe5788d90d792ec5f48b",
+        "url": "https://deb.debian.org/debian/pool/main/l/lz4/lz4_1.10.0.orig.tar.gz"
+      },
+      {
+        "sha256": "8d276c3254182c2c9cf319b9a6504cf257c56b441f37d3db8ad97d33d46a0911",
+        "url": "https://deb.debian.org/debian/pool/main/l/lz4/lz4_1.10.0-4.debian.tar.xz"
+      }
+    ],
+    "version": "1.10.0-4"
+  },
+  "liblzma.so.5": {
+    "deb": "https://deb.debian.org/debian/pool/main/x/xz-utils/liblzma5_5.8.1-1+deb13u2_amd64.deb",
+    "deb_sha256": "b38acab30f295bf1066a6632e31cbd0a1980f2924b38040cda131d5dea5384ec",
+    "match": "SHA256",
+    "notice": "LICENSES/debian/liblzma5.txt",
+    "original_sha256": "7ca392e92ebb94b6f8ee094cbd5243185e4452377b94acc657f7ba8c8f9dda2c",
+    "package": "liblzma5",
+    "sha256": "7ca392e92ebb94b6f8ee094cbd5243185e4452377b94acc657f7ba8c8f9dda2c",
+    "source": "xz-utils",
+    "source_version": "5.8.1-1+deb13u2",
+    "sources": [
+      {
+        "sha256": "f02574465dcb7da3d5b7bdfc20ea350248c3371b0df36bb005152af80d61cdfc",
+        "url": "https://deb.debian.org/debian-security/pool/updates/main/x/xz-utils/xz-utils_5.8.1-1+deb13u2.dsc"
+      },
+      {
+        "sha256": "0b54f79df85912504de0b14aec7971e3f964491af1812d83447005807513cd9e",
+        "url": "https://deb.debian.org/debian-security/pool/updates/main/x/xz-utils/xz-utils_5.8.1.orig.tar.xz"
+      },
+      {
+        "sha256": "4138f4ceca1aa7fd2085fb15a23f6d495d27bca6d3c49c429a8520ea622c27ae",
+        "url": "https://deb.debian.org/debian-security/pool/updates/main/x/xz-utils/xz-utils_5.8.1.orig.tar.xz.asc"
+      },
+      {
+        "sha256": "7dfcff43a8035561c4860a4893f7cf9de5e977e79a90aee4d101053e21912cb0",
+        "url": "https://deb.debian.org/debian-security/pool/updates/main/x/xz-utils/xz-utils_5.8.1-1+deb13u2.debian.tar.xz"
+      }
+    ],
+    "version": "5.8.1-1+deb13u2"
+  },
+  "libmd.so.0": {
+    "deb": "https://deb.debian.org/debian/pool/main/libm/libmd/libmd0_1.1.0-2+b1_amd64.deb",
+    "deb_sha256": "7244ec3839b61fac0c1884fe08aaa040f26e8f1f35f1f5d3482eacefd30d1b44",
+    "match": "SHA256",
+    "notice": "LICENSES/debian/libmd0.txt",
+    "original_sha256": "1c8c51474c0eb67dabd9f1605097eb58195cdabef64427ae17cfcd2053c37479",
+    "package": "libmd0",
+    "sha256": "1c8c51474c0eb67dabd9f1605097eb58195cdabef64427ae17cfcd2053c37479",
+    "source": "libmd",
+    "source_version": "1.1.0-2",
+    "sources": [
+      {
+        "sha256": "46cc951cd6d71bbfeff4522de66f968fb92601ec4cc622b07f6ac0a2a36ac5f0",
+        "url": "https://deb.debian.org/debian/pool/main/libm/libmd/libmd_1.1.0-2.dsc"
+      },
+      {
+        "sha256": "1bd6aa42275313af3141c7cf2e5b964e8b1fd488025caf2f971f43b00776b332",
+        "url": "https://deb.debian.org/debian/pool/main/libm/libmd/libmd_1.1.0.orig.tar.xz"
+      },
+      {
+        "sha256": "402fd3024e43ab975733d09e661804a58ca58697194e4b15216b1217cfe1dadb",
+        "url": "https://deb.debian.org/debian/pool/main/libm/libmd/libmd_1.1.0.orig.tar.xz.asc"
+      },
+      {
+        "sha256": "3b6ff35fc921eb5450fa9bf2d300c9e058e3771f96f8f13f759768fadd53324c",
+        "url": "https://deb.debian.org/debian/pool/main/libm/libmd/libmd_1.1.0-2.debian.tar.xz"
+      }
+    ],
+    "version": "1.1.0-2+b1"
+  },
+  "libmp3lame.so.0": {
+    "deb": "https://deb.debian.org/debian/pool/main/l/lame/libmp3lame0_3.100-6_amd64.deb",
+    "deb_sha256": "b1292c749172e7623547ecf684da57d3ec6ca22109f08b11bbb9e6be6e6beb95",
+    "match": "SHA256",
+    "notice": "LICENSES/debian/libmp3lame0.txt",
+    "original_sha256": "33aec7029d42a903d0a127c549021c4e886273d29e97422b6f5b7fc6d49b8d1b",
+    "package": "libmp3lame0",
+    "sha256": "33aec7029d42a903d0a127c549021c4e886273d29e97422b6f5b7fc6d49b8d1b",
+    "source": "lame",
+    "source_version": "3.100-6",
+    "sources": [
+      {
+        "sha256": "6a402771625fa80785a2b904697ba9c7e74a1ee4fa536354e9e88f08e2a4073b",
+        "url": "https://deb.debian.org/debian/pool/main/l/lame/lame_3.100-6.dsc"
+      },
+      {
+        "sha256": "ddfe36cab873794038ae2c1210557ad34857a4b6bdc515785d1da9e175b1da1e",
+        "url": "https://deb.debian.org/debian/pool/main/l/lame/lame_3.100.orig.tar.gz"
+      },
+      {
+        "sha256": "35c6af528d139737c8beede450ad99fe0c1f1764455d23321038b5c4a2b4574c",
+        "url": "https://deb.debian.org/debian/pool/main/l/lame/lame_3.100-6.debian.tar.xz"
+      }
+    ],
+    "version": "3.100-6"
+  },
+  "libmpg123.so.0": {
+    "deb": "https://deb.debian.org/debian/pool/main/m/mpg123/libmpg123-0t64_1.32.10-1+deb13u1_amd64.deb",
+    "deb_sha256": "31fa6ef638f1fdbe198faee0b6fe50d9dd468077f8247cc3dbf6b2250abb6101",
+    "match": "SHA256",
+    "notice": "LICENSES/debian/libmpg123-0t64.txt",
+    "original_sha256": "b5963c5d72f19d4c86010150277a9630a13ce784b4f8af27659b66b69b25b3b8",
+    "package": "libmpg123-0t64",
+    "sha256": "b5963c5d72f19d4c86010150277a9630a13ce784b4f8af27659b66b69b25b3b8",
+    "source": "mpg123",
+    "source_version": "1.32.10-1+deb13u1",
+    "sources": [
+      {
+        "sha256": "1459a19e4c8cc7df81a6499a37eaf85041fb34af3267a5a73a4160766a71b75c",
+        "url": "https://deb.debian.org/debian/pool/main/m/mpg123/mpg123_1.32.10-1+deb13u1.dsc"
+      },
+      {
+        "sha256": "98867a796fa1eeb161847d211734d585ff61c56712fbc333de416fea7b59de29",
+        "url": "https://deb.debian.org/debian/pool/main/m/mpg123/mpg123_1.32.10.orig.tar.xz"
+      },
+      {
+        "sha256": "cba7a4fd6b2f73b99abaf85eeee96964b31b9695aeed77e6b8e8e50e219ef19f",
+        "url": "https://deb.debian.org/debian/pool/main/m/mpg123/mpg123_1.32.10-1+deb13u1.debian.tar.xz"
+      }
+    ],
+    "version": "1.32.10-1+deb13u1"
+  },
+  "libnettle.so.8": {
+    "deb": "https://deb.debian.org/debian/pool/main/n/nettle/libnettle8t64_3.10.1-1_amd64.deb",
+    "deb_sha256": "1b03d4a9cd9c8143ba50fe6396f36937e901a317d492d179f4596862c1731cfe",
+    "match": "SHA256",
+    "notice": "LICENSES/debian/libnettle8t64.txt",
+    "original_sha256": "34ac695c167a593d3587bd88592d33d53e5dc4035984f84446100962f57376fd",
+    "package": "libnettle8t64",
+    "sha256": "34ac695c167a593d3587bd88592d33d53e5dc4035984f84446100962f57376fd",
+    "source": "nettle",
+    "source_version": "3.10.1-1",
+    "sources": [
+      {
+        "sha256": "7b440850ce04b341363f3f5e23dfb9f96ebf7d52e0ef7ba2d07120c90ca61b3c",
+        "url": "https://deb.debian.org/debian/pool/main/n/nettle/nettle_3.10.1-1.dsc"
+      },
+      {
+        "sha256": "b0fcdd7fc0cdea6e80dcf1dd85ba794af0d5b4a57e26397eee3bc193272d9132",
+        "url": "https://deb.debian.org/debian/pool/main/n/nettle/nettle_3.10.1.orig.tar.gz"
+      },
+      {
+        "sha256": "2d40d02ddac5985d8833532a17a0ef96cb685ee0547ee9617ec13793b22e34c6",
+        "url": "https://deb.debian.org/debian/pool/main/n/nettle/nettle_3.10.1-1.debian.tar.xz"
+      }
+    ],
+    "version": "3.10.1-1"
+  },
+  "libogg.so.0": {
+    "deb": "https://deb.debian.org/debian/pool/main/libo/libogg/libogg0_1.3.5-3+b2_amd64.deb",
+    "deb_sha256": "911aec914f5bda0788164ff8068b682537378bf8d407b1d6c1b377522f96b83b",
+    "match": "SHA256",
+    "notice": "LICENSES/debian/libogg0.txt",
+    "original_sha256": "642a3280273c5ecd8e1ff6c58c9fac3bffc1da41b878c9362473f59174937f77",
+    "package": "libogg0",
+    "sha256": "642a3280273c5ecd8e1ff6c58c9fac3bffc1da41b878c9362473f59174937f77",
+    "source": "libogg",
+    "source_version": "1.3.5-3",
+    "sources": [
+      {
+        "sha256": "dd0bac7c6961f95290250f82940aba93582edc3924372afc8fd310af5db995a0",
+        "url": "https://deb.debian.org/debian/pool/main/libo/libogg/libogg_1.3.5-3.dsc"
+      },
+      {
+        "sha256": "c4d91be36fc8e54deae7575241e03f4211eb102afb3fc0775fbbc1b740016705",
+        "url": "https://deb.debian.org/debian/pool/main/libo/libogg/libogg_1.3.5.orig.tar.xz"
+      },
+      {
+        "sha256": "980cc7c95d72d2a9c56cf9d602b8296c6551528890f28fee6769b801ea0e54f3",
+        "url": "https://deb.debian.org/debian/pool/main/libo/libogg/libogg_1.3.5-3.debian.tar.xz"
+      }
+    ],
+    "version": "1.3.5-3+b2"
+  },
+  "libopenmpt.so.0": {
+    "deb": "https://deb.debian.org/debian/pool/main/libo/libopenmpt/libopenmpt0t64_0.7.13-1+b1_amd64.deb",
+    "deb_sha256": "37537d1b0dc3798d9157aa453427609a3e7f52c0c89b36563764c193194aaa6a",
+    "match": "SHA256",
+    "notice": "LICENSES/debian/libopenmpt0t64.txt",
+    "original_sha256": "0a6b0f94a16c3e0c6a4eb4221e4fe8477aa9430e5d632a747df7e475a064677c",
+    "package": "libopenmpt0t64",
+    "sha256": "0a6b0f94a16c3e0c6a4eb4221e4fe8477aa9430e5d632a747df7e475a064677c",
+    "source": "libopenmpt",
+    "source_version": "0.7.13-1",
+    "sources": [
+      {
+        "sha256": "f6a2a6730f57655c358539eceacb9bc46c8e754fef43a0eb965ada8be012d826",
+        "url": "https://deb.debian.org/debian/pool/main/libo/libopenmpt/libopenmpt_0.7.13-1.dsc"
+      },
+      {
+        "sha256": "296866dcc3e73c7125bcf21e3bed81f950c7d84a4193a1c4dafb9dfb539d82fb",
+        "url": "https://deb.debian.org/debian/pool/main/libo/libopenmpt/libopenmpt_0.7.13.orig.tar.xz"
+      },
+      {
+        "sha256": "99d97b4aad4e1e72087494a0783dcebe609b0dd9d0a231731085fb3a71d3fd5c",
+        "url": "https://deb.debian.org/debian/pool/main/libo/libopenmpt/libopenmpt_0.7.13-1.debian.tar.xz"
+      }
+    ],
+    "version": "0.7.13-1+b1"
+  },
+  "libopus.so.0": {
+    "deb": "https://deb.debian.org/debian/pool/main/o/opus/libopus0_1.5.2-2_amd64.deb",
+    "deb_sha256": "794056db33d71b2ac4bd8b5a4eb23b627bcb8a49d123c33b6e841a996253a067",
+    "match": "SHA256",
+    "notice": "LICENSES/debian/libopus0.txt",
+    "original_sha256": "621e97f23655dbf2727873b7717e3b65ae8c734f84a0848f88c21edb95202357",
+    "package": "libopus0",
+    "sha256": "621e97f23655dbf2727873b7717e3b65ae8c734f84a0848f88c21edb95202357",
+    "source": "opus",
+    "source_version": "1.5.2-2",
+    "sources": [
+      {
+        "sha256": "cffb4091c9fc81ac4320402c061845200c2c21a63470587fd10c0d08e4f59215",
+        "url": "https://deb.debian.org/debian/pool/main/o/opus/opus_1.5.2-2.dsc"
+      },
+      {
+        "sha256": "65c1d2f78b9f2fb20082c38cbe47c951ad5839345876e46941612ee87f9a7ce1",
+        "url": "https://deb.debian.org/debian/pool/main/o/opus/opus_1.5.2.orig.tar.gz"
+      },
+      {
+        "sha256": "03408f5bbd128564b513ff884b1ddcb3b3ce6ddf0bb0ebe6c4bf46b522b5e78b",
+        "url": "https://deb.debian.org/debian/pool/main/o/opus/opus_1.5.2-2.debian.tar.xz"
+      }
+    ],
+    "version": "1.5.2-2"
+  },
+  "libsamplerate.so.0": {
+    "deb": "https://deb.debian.org/debian/pool/main/libs/libsamplerate/libsamplerate0_0.2.2-4+b2_amd64.deb",
+    "deb_sha256": "2665417fa996c1e249dbaa65c32305ac666e5ae865fad0f109b629935ec0bd18",
+    "match": "SHA256",
+    "notice": "LICENSES/debian/libsamplerate0.txt",
+    "original_sha256": "2c6ac93554ae3297ad18e81d377c39d291141e4d40a73e6f7281e49a7fcb033b",
+    "package": "libsamplerate0",
+    "sha256": "2c6ac93554ae3297ad18e81d377c39d291141e4d40a73e6f7281e49a7fcb033b",
+    "source": "libsamplerate",
+    "source_version": "0.2.2-4",
+    "sources": [
+      {
+        "sha256": "7c7569543c52f5317349fe369190e7d6b7c39c880a7fe4ee8b0c2cca7277ea34",
+        "url": "https://deb.debian.org/debian/pool/main/libs/libsamplerate/libsamplerate_0.2.2-4.dsc"
+      },
+      {
+        "sha256": "16e881487f184250deb4fcb60432d7556ab12cb58caea71ef23960aec6c0405a",
+        "url": "https://deb.debian.org/debian/pool/main/libs/libsamplerate/libsamplerate_0.2.2.orig.tar.gz"
+      },
+      {
+        "sha256": "ef1987b0d87a79da66b5dfec3c00f3c2e84f658ccaa7025aa885f4f97e7beb9a",
+        "url": "https://deb.debian.org/debian/pool/main/libs/libsamplerate/libsamplerate_0.2.2-4.debian.tar.xz"
+      }
+    ],
+    "version": "0.2.2-4+b2"
+  },
+  "libsidplayfp.so.6": {
+    "deb": "https://deb.debian.org/debian/pool/main/libs/libsidplayfp/libsidplayfp6_2.12.0-1_amd64.deb",
+    "deb_sha256": "6fe77c5b3127dc62ceb50405d75152d18d1550db923e9606e59129fa9ebbf165",
+    "match": "SHA256",
+    "notice": "LICENSES/debian/libsidplayfp6.txt",
+    "original_sha256": "49c3794ccf64fa55d18618e12cf64efff5e341f1fccb8254001bbf13e6f2f1fe",
+    "package": "libsidplayfp6",
+    "sha256": "49c3794ccf64fa55d18618e12cf64efff5e341f1fccb8254001bbf13e6f2f1fe",
+    "source": "libsidplayfp",
+    "source_version": "2.12.0-1",
+    "sources": [
+      {
+        "sha256": "4b71d3ffd9b7542853504862e716d417c51f49d1673717e8c0258dff61d88847",
+        "url": "https://deb.debian.org/debian/pool/main/libs/libsidplayfp/libsidplayfp_2.12.0-1.dsc"
+      },
+      {
+        "sha256": "bc4f4fa203dcf0736fe48c23dce9aa0db825370e5941e7595e4851efe6937cdc",
+        "url": "https://deb.debian.org/debian/pool/main/libs/libsidplayfp/libsidplayfp_2.12.0.orig.tar.gz"
+      },
+      {
+        "sha256": "ee32983a96a8acf8bb2135a9e4370e284d8bdbb93c18a9e63bed3caeb9603d02",
+        "url": "https://deb.debian.org/debian/pool/main/libs/libsidplayfp/libsidplayfp_2.12.0-1.debian.tar.xz"
+      }
+    ],
+    "version": "2.12.0-1"
+  },
+  "libsndfile.so.1": {
+    "deb": "https://deb.debian.org/debian/pool/main/libs/libsndfile/libsndfile1_1.2.0-1+deb12u1_amd64.deb",
+    "deb_sha256": "02dc3f08fe8476e82e005f412e3b7289ff641180f33a9be8073f4bde61c85e8e",
+    "match": "SHA256",
+    "notice": "LICENSES/debian/libsndfile1.txt",
+    "original_sha256": "3441ea8e0666f733a9b17d152aa43950b500678f484070e8654afa0c30b686dd",
+    "package": "libsndfile1",
+    "sha256": "3441ea8e0666f733a9b17d152aa43950b500678f484070e8654afa0c30b686dd",
+    "source": "libsndfile",
+    "source_version": "1.2.0-1+deb12u1",
+    "sources": [
+      {
+        "sha256": "74686b038b925f4b238d0a37e36671e5b924fe1678083037494923140403fa8e",
+        "url": "https://deb.debian.org/debian/pool/main/libs/libsndfile/libsndfile_1.2.0-1+deb12u1.dsc"
+      },
+      {
+        "sha256": "62dc4e2bcd45f6f0e89cbc3522cc90eb174dca0eef0a0d19ead289833b390cd7",
+        "url": "https://deb.debian.org/debian/pool/main/libs/libsndfile/libsndfile_1.2.0.orig.tar.gz"
+      },
+      {
+        "sha256": "77b8c1c5fc6d110f08535ccb76f65c284a441e544a0698e3dee65c5bda882eee",
+        "url": "https://deb.debian.org/debian/pool/main/libs/libsndfile/libsndfile_1.2.0-1+deb12u1.debian.tar.xz"
+      }
+    ],
+    "version": "1.2.0-1+deb12u1"
+  },
+  "libsndio.so.7": {
+    "deb": "https://deb.debian.org/debian/pool/main/s/sndio/libsndio7.0_1.10.0-0.1_amd64.deb",
+    "deb_sha256": "4ddb8b7c9cafbea65b65727dbba207e3a33c08457ef6c179b23296cb9d5b52dc",
+    "match": "SHA256",
+    "notice": "LICENSES/debian/libsndio7.0.txt",
+    "original_sha256": "255722b60877bd692f974d03e5fca1ccda33965284abe57a3043240c4dcd4dde",
+    "package": "libsndio7.0",
+    "sha256": "255722b60877bd692f974d03e5fca1ccda33965284abe57a3043240c4dcd4dde",
+    "source": "sndio",
+    "source_version": "1.10.0-0.1",
+    "sources": [
+      {
+        "sha256": "1d0de33a272495291e0a8ce71f38e9944d4ee2d869c8babe1d7bbb1aebdbeed7",
+        "url": "https://deb.debian.org/debian/pool/main/s/sndio/sndio_1.10.0-0.1.dsc"
+      },
+      {
+        "sha256": "bebd3bfd01c50c9376cf3e7814b9379bed9e17d0393b5113b7eb7a3d0d038c54",
+        "url": "https://deb.debian.org/debian/pool/main/s/sndio/sndio_1.10.0.orig.tar.gz"
+      },
+      {
+        "sha256": "1ca7b57f1cce78c38bd513694872ae7c00c8b50a02d92c3c91358615cf8f6778",
+        "url": "https://deb.debian.org/debian/pool/main/s/sndio/sndio_1.10.0-0.1.debian.tar.xz"
+      }
+    ],
+    "version": "1.10.0-0.1"
+  },
+  "libstdc++.so.6": {
+    "deb": "https://deb.debian.org/debian/pool/main/g/gcc-14/libstdc++6_14.2.0-19_amd64.deb",
+    "deb_sha256": "ab1fa05837aa7a92aae748fd07a18a35f7d18bb4a71c4724fe2bbf0e32089de0",
+    "match": "SHA256",
+    "notice": "LICENSES/debian/libstdc++6.txt",
+    "original_sha256": "972bb2a18b71140dab0240f8a1f68ab3fb1d56bcd4c4f824a91b70888faf5a00",
+    "package": "libstdc++6",
+    "sha256": "972bb2a18b71140dab0240f8a1f68ab3fb1d56bcd4c4f824a91b70888faf5a00",
+    "source": "gcc-14",
+    "source_version": "14.2.0-19",
+    "sources": [
+      {
+        "sha256": "7db1e202cce66617e9134a662c877a3a773de5b612fd52179815877e0ecfb847",
+        "url": "https://deb.debian.org/debian-security/pool/updates/main/g/gcc-14/gcc-14_14.2.0-19.dsc"
+      },
+      {
+        "sha256": "e162a5ef3f0077ecae598c6556908d2ab80841532df3398072a96a6df6e6aa29",
+        "url": "https://deb.debian.org/debian-security/pool/updates/main/g/gcc-14/gcc-14_14.2.0.orig.tar.gz"
+      },
+      {
+        "sha256": "31cbab4bafa48aa1c540497bd8098cbcf98e673778f927651ed944709f687781",
+        "url": "https://deb.debian.org/debian-security/pool/updates/main/g/gcc-14/gcc-14_14.2.0-19.debian.tar.xz"
+      }
+    ],
+    "version": "14.2.0-19"
+  },
+  "libvorbis.so.0": {
+    "deb": "https://deb.debian.org/debian/pool/main/libv/libvorbis/libvorbis0a_1.3.7-3_amd64.deb",
+    "deb_sha256": "0465f7f602f7b00965e58e7273b5876060ab7946f0452a9f95d979046932cc42",
+    "match": "SHA256",
+    "notice": "LICENSES/debian/libvorbis0a.txt",
+    "original_sha256": "0685850ab1d1e71e4c162c18b26bfa41a9dd97ff22682a773df4ba6df3bc961a",
+    "package": "libvorbis0a",
+    "sha256": "0685850ab1d1e71e4c162c18b26bfa41a9dd97ff22682a773df4ba6df3bc961a",
+    "source": "libvorbis",
+    "source_version": "1.3.7-3",
+    "sources": [
+      {
+        "sha256": "14666d60addd93c86bbbf573ef3fbc9f17818235473514c026652073ed1b550b",
+        "url": "https://deb.debian.org/debian/pool/main/libv/libvorbis/libvorbis_1.3.7-3.dsc"
+      },
+      {
+        "sha256": "0e982409a9c3fc82ee06e08205b1355e5c6aa4c36bca58146ef399621b0ce5ab",
+        "url": "https://deb.debian.org/debian/pool/main/libv/libvorbis/libvorbis_1.3.7.orig.tar.gz"
+      },
+      {
+        "sha256": "e6bd6b3ba76c784dffddd4e4f531a4e2d249dfef4c64bc4b262d27a0945268ed",
+        "url": "https://deb.debian.org/debian/pool/main/libv/libvorbis/libvorbis_1.3.7-3.debian.tar.xz"
+      }
+    ],
+    "version": "1.3.7-3"
+  },
+  "libvorbisenc.so.2": {
+    "deb": "https://deb.debian.org/debian/pool/main/libv/libvorbis/libvorbisenc2_1.3.7-3_amd64.deb",
+    "deb_sha256": "5fbbf06a5b196235aa2753cd12bbe7f843328571d368f15b1c337578e29f73a2",
+    "match": "SHA256",
+    "notice": "LICENSES/debian/libvorbisenc2.txt",
+    "original_sha256": "db5b676baf57298eedf65528ec31837f8c6fd9b7c8f03b162fc1666ce127c347",
+    "package": "libvorbisenc2",
+    "sha256": "db5b676baf57298eedf65528ec31837f8c6fd9b7c8f03b162fc1666ce127c347",
+    "source": "libvorbis",
+    "source_version": "1.3.7-3",
+    "sources": [
+      {
+        "sha256": "14666d60addd93c86bbbf573ef3fbc9f17818235473514c026652073ed1b550b",
+        "url": "https://deb.debian.org/debian/pool/main/libv/libvorbis/libvorbis_1.3.7-3.dsc"
+      },
+      {
+        "sha256": "0e982409a9c3fc82ee06e08205b1355e5c6aa4c36bca58146ef399621b0ce5ab",
+        "url": "https://deb.debian.org/debian/pool/main/libv/libvorbis/libvorbis_1.3.7.orig.tar.gz"
+      },
+      {
+        "sha256": "e6bd6b3ba76c784dffddd4e4f531a4e2d249dfef4c64bc4b262d27a0945268ed",
+        "url": "https://deb.debian.org/debian/pool/main/libv/libvorbis/libvorbis_1.3.7-3.debian.tar.xz"
+      }
+    ],
+    "version": "1.3.7-3"
+  },
+  "libvorbisfile.so.3": {
+    "deb": "https://deb.debian.org/debian/pool/main/libv/libvorbis/libvorbisfile3_1.3.7-3_amd64.deb",
+    "deb_sha256": "02822ab3da107b6f65bb3f7ac5bc8d68f51f998dd6886dd38f509f4d04d0ccd6",
+    "match": "SHA256",
+    "notice": "LICENSES/debian/libvorbisfile3.txt",
+    "original_sha256": "da151c0441bc7baf8b4a05e8e00d26fa9ff6c447a146925fbdeb576b89fc51e5",
+    "package": "libvorbisfile3",
+    "sha256": "da151c0441bc7baf8b4a05e8e00d26fa9ff6c447a146925fbdeb576b89fc51e5",
+    "source": "libvorbis",
+    "source_version": "1.3.7-3",
+    "sources": [
+      {
+        "sha256": "14666d60addd93c86bbbf573ef3fbc9f17818235473514c026652073ed1b550b",
+        "url": "https://deb.debian.org/debian/pool/main/libv/libvorbis/libvorbis_1.3.7-3.dsc"
+      },
+      {
+        "sha256": "0e982409a9c3fc82ee06e08205b1355e5c6aa4c36bca58146ef399621b0ce5ab",
+        "url": "https://deb.debian.org/debian/pool/main/libv/libvorbis/libvorbis_1.3.7.orig.tar.gz"
+      },
+      {
+        "sha256": "e6bd6b3ba76c784dffddd4e4f531a4e2d249dfef4c64bc4b262d27a0945268ed",
+        "url": "https://deb.debian.org/debian/pool/main/libv/libvorbis/libvorbis_1.3.7-3.debian.tar.xz"
+      }
+    ],
+    "version": "1.3.7-3"
+  },
+  "libxml2.so.2": {
+    "deb": "https://deb.debian.org/debian/pool/main/libx/libxml2/libxml2_2.12.7+dfsg+really2.9.14-2.1+deb13u3_amd64.deb",
+    "deb_sha256": "e0c6b63ce4602a036a526f60fe5e6c1586710688058d98fc1001b9b3147b7efd",
+    "match": "SHA256",
+    "notice": "LICENSES/debian/libxml2.txt",
+    "original_sha256": "8f2643af68a9eba917929046806dabd1848867068d0eee0f6799288a8e886963",
+    "package": "libxml2",
+    "sha256": "8f2643af68a9eba917929046806dabd1848867068d0eee0f6799288a8e886963",
+    "source": "libxml2",
+    "source_version": "2.12.7+dfsg+really2.9.14-2.1+deb13u3",
+    "sources": [
+      {
+        "sha256": "04b1da890535b11e3db231f39114ee09e643badceff79441d749d0ca78efaaa5",
+        "url": "https://deb.debian.org/debian/pool/main/libx/libxml2/libxml2_2.12.7+dfsg+really2.9.14-2.1+deb13u3.dsc"
+      },
+      {
+        "sha256": "4fe913dec8b1ab89d13b489b419a8203176ea39e931eaa0d25b17eafb9c279e9",
+        "url": "https://deb.debian.org/debian/pool/main/libx/libxml2/libxml2_2.12.7+dfsg+really2.9.14.orig.tar.xz"
+      },
+      {
+        "sha256": "3b6d265f482d6a8fbe3c056d2006fb3b563b4a838f7258b388ac5f0b29206921",
+        "url": "https://deb.debian.org/debian/pool/main/libx/libxml2/libxml2_2.12.7+dfsg+really2.9.14-2.1+deb13u3.debian.tar.xz"
+      }
+    ],
+    "version": "2.12.7+dfsg+really2.9.14-2.1+deb13u3"
+  },
+  "libxmp.so.4": {
+    "deb": "https://deb.debian.org/debian/pool/main/libx/libxmp/libxmp4_4.6.2-2_amd64.deb",
+    "deb_sha256": "e336a44ad6af98ddb47afd2c5228a6614e04b0246e15d0c063defde4730386c0",
+    "match": "SHA256",
+    "notice": "LICENSES/debian/libxmp4.txt",
+    "original_sha256": "cb0d8b9681cfade70de120d4358a4a366932af8bdc259a4c6e95c8b653bbd88d",
+    "package": "libxmp4",
+    "sha256": "cb0d8b9681cfade70de120d4358a4a366932af8bdc259a4c6e95c8b653bbd88d",
+    "source": "libxmp",
+    "source_version": "4.6.2-2",
+    "sources": [
+      {
+        "sha256": "5b2576a5104d0dc52fd1730559dac7a3428fa1a2f87f6f91399275e24098a673",
+        "url": "https://deb.debian.org/debian/pool/main/libx/libxmp/libxmp_4.6.2-2.dsc"
+      },
+      {
+        "sha256": "acac1705be2c4fb4d2d70dc05759853ba6aab747a83de576b082784d46f5a4b9",
+        "url": "https://deb.debian.org/debian/pool/main/libx/libxmp/libxmp_4.6.2.orig.tar.gz"
+      },
+      {
+        "sha256": "3fe78c8b108101ee2db5d0137d8d247b0a27dfc7516449413f6640ddb2b82fd4",
+        "url": "https://deb.debian.org/debian/pool/main/libx/libxmp/libxmp_4.6.2-2.debian.tar.xz"
+      }
+    ],
+    "version": "4.6.2-2"
+  },
+  "libxxhash.so.0": {
+    "deb": "https://deb.debian.org/debian/pool/main/x/xxhash/libxxhash0_0.8.3-2_amd64.deb",
+    "deb_sha256": "81da7064d56fc044f5db4bb3c1e80ff50a4986dcbbf80d958eeca565b44c157f",
+    "match": "SHA256",
+    "notice": "LICENSES/debian/libxxhash0.txt",
+    "original_sha256": "7dd49b353facbee50c371d0559ce29db5afee5ac33249ca5c7068420fb642762",
+    "package": "libxxhash0",
+    "sha256": "7dd49b353facbee50c371d0559ce29db5afee5ac33249ca5c7068420fb642762",
+    "source": "xxhash",
+    "source_version": "0.8.3-2",
+    "sources": [
+      {
+        "sha256": "9d1f7aaace7871fbdb8775d756c6eaca84e6ad5d8e9c6ac465b7e0adc06ff90c",
+        "url": "https://deb.debian.org/debian/pool/main/x/xxhash/xxhash_0.8.3-2.dsc"
+      },
+      {
+        "sha256": "aae608dfe8213dfd05d909a57718ef82f30722c392344583d3f39050c7f29a80",
+        "url": "https://deb.debian.org/debian/pool/main/x/xxhash/xxhash_0.8.3.orig.tar.gz"
+      },
+      {
+        "sha256": "13824bfb2b2367225dfe3090d0ae050614f1c470a47db7232a2e9d4b2b14ad31",
+        "url": "https://deb.debian.org/debian/pool/main/x/xxhash/xxhash_0.8.3-2.debian.tar.xz"
+      }
+    ],
+    "version": "0.8.3-2"
+  },
+  "libz.so.1": {
+    "deb": "https://deb.debian.org/debian/pool/main/z/zlib/zlib1g_1.3.dfsg+really1.3.1-1+deb13u1_amd64.deb",
+    "deb_sha256": "8c27c342230503b73dfde629642c3b352e87b554e06d60cf58772f236a305ceb",
+    "match": "SHA256",
+    "notice": "LICENSES/debian/zlib1g.txt",
+    "original_sha256": "6c13931760210e8b391b63a337dfe4071346c4ad6e3827694edb7b6989bb16dd",
+    "package": "zlib1g",
+    "sha256": "6c13931760210e8b391b63a337dfe4071346c4ad6e3827694edb7b6989bb16dd",
+    "source": "zlib",
+    "source_version": "1:1.3.dfsg+really1.3.1-1+deb13u1",
+    "sources": [
+      {
+        "sha256": "7954224611bd043d62c094abf81cefcf9d97276479fc495767fcbc92cc6552f2",
+        "url": "https://deb.debian.org/debian-security/pool/updates/main/z/zlib/zlib_1.3.dfsg+really1.3.1-1+deb13u1.dsc"
+      },
+      {
+        "sha256": "60dd315c07f616887caa029408308a018ace66e3d142726a97db164b3b8f69fb",
+        "url": "https://deb.debian.org/debian-security/pool/updates/main/z/zlib/zlib_1.3.dfsg+really1.3.1.orig.tar.gz"
+      },
+      {
+        "sha256": "4e99de80447700cf16ecf8ed3e77fabb39f085a5fffc66713466ccf07397cc04",
+        "url": "https://deb.debian.org/debian-security/pool/updates/main/z/zlib/zlib_1.3.dfsg+really1.3.1-1+deb13u1.debian.tar.xz"
+      }
+    ],
+    "version": "1:1.3.dfsg+really1.3.1-1+deb13u1"
+  },
+  "libzstd.so.1": {
+    "deb": "https://deb.debian.org/debian-security/pool/updates/main/libz/libzstd/libzstd1_1.5.7+dfsg-1+deb13u1_amd64.deb",
+    "deb_sha256": "23a6f8a774d5dceda5f759b4ecdcdd652dfbefbf8271912e6a7ab0ee3250dc75",
+    "match": "SHA256",
+    "notice": "LICENSES/debian/libzstd1.txt",
+    "original_sha256": "2b6086dc619ad12d716a5a6a6cec162b7ff9a71bd772b1d07b51751c503afefd",
+    "package": "libzstd1",
+    "sha256": "2b6086dc619ad12d716a5a6a6cec162b7ff9a71bd772b1d07b51751c503afefd",
+    "source": "libzstd",
+    "source_version": "1.5.7+dfsg-1+deb13u1",
+    "sources": [
+      {
+        "sha256": "32f2d49685864a4f03f639ac59cfd19674b650e1f2b007705b01342cb0fd5cc3",
+        "url": "https://deb.debian.org/debian-security/pool/updates/main/libz/libzstd/libzstd_1.5.7+dfsg-1+deb13u1.dsc"
+      },
+      {
+        "sha256": "0c092ef267edce57ba7f3f2645c861f72eaf5e76273c6c3632869423464b90a5",
+        "url": "https://deb.debian.org/debian-security/pool/updates/main/libz/libzstd/libzstd_1.5.7+dfsg.orig.tar.xz"
+      },
+      {
+        "sha256": "adc44c628b74a7a4eff4fbed4681e8fdc8ffe8e4bc31aa9ea6a41a07a2281d23",
+        "url": "https://deb.debian.org/debian-security/pool/updates/main/libz/libzstd/libzstd_1.5.7+dfsg-1+deb13u1.debian.tar.xz"
+      }
+    ],
+    "version": "1.5.7+dfsg-1+deb13u1"
+  }
+}
